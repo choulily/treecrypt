@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=TreeCrypt
+Comment=Browse and decrypt a TreeCrypt encrypted folder tree
+Exec=treecrypt-gui
+Terminal=false
+Categories=Utility;Security;
+Keywords=encryption;7z;backup;vault;

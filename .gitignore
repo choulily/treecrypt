@@ -1,0 +1,24 @@
+# Build trees
+/build/
+/build-*/
+/cmake-build-*/
+
+# Packaging staging (dist/ is committed as the release package)
+*.o
+*.a.tmp
+*.exe.tmp
+
+# CMake artifacts outside build dirs
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+compile_commands.json
+CTestTestfile.cmake
+Testing/
+*_autogen/
+
+# Editor/OS noise
+.DS_Store
+.vscode/
+.idea/
+*.swp

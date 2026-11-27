@@ -1,0 +1,5 @@
+TreeCrypt Windows x86-64 headless CLI
+Built: 2026-11-27T13:55:05Z
+Target: Windows 10/11 x86-64, console subsystem, UCRT
+Dependencies: bundled 7zr.exe; statically linked libsodium and SQLite
+No Windows GUI is built by design.

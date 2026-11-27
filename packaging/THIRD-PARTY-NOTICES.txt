@@ -1,0 +1,23 @@
+TreeCrypt includes or bundles the following third-party components:
+
+7-Zip / 7zr.exe (Windows package)
+  Version: 26.04 standalone
+  Copyright (C) Igor Pavlov
+  License: GNU LGPL / BSD-style / public domain components; see 7-Zip-License.txt
+  https://www.7-zip.org/
+
+libsodium (statically linked into the Windows CLI)
+  Version: 1.0.20
+  Copyright (c) 2013-2025 Frank Denis and contributors
+  License: ISC; see libsodium-LICENSE
+  https://libsodium.org/
+
+SQLite (statically linked into the Windows CLI)
+  Version: 3.50.4 amalgamation
+  SQLite is in the public domain.
+  https://sqlite.org/
+
+Qt 6 (Linux GUI only, dynamically linked)
+  Copyright (C) The Qt Company and contributors
+  License: LGPL/GPL/commercial; use is governed by the installed Qt distribution.
+  https://qt.io/
